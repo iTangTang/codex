@@ -1,0 +1,139 @@
+model_provider = "custom"
+model = "deepseek-v4-flash"
+model_reasoning_effort = "high"
+disable_response_storage = true
+notify = ["/Users/yida/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
+model_catalog_json = "cc-switch-model-catalog.json"
+
+[model_providers]
+[model_providers.custom]
+name = "deepseek"
+base_url = "http://127.0.0.1:15721/v1"
+wire_api = "responses"
+requires_openai_auth = true
+experimental_bearer_token = "PROXY_MANAGED"
+
+[marketplaces.openai-bundled]
+last_updated = "2026-08-13T10:48:12Z"
+source_type = "local"
+source = "/Users/yida/.codex/.tmp/bundled-marketplaces/openai-bundled"
+
+[marketplaces.openai-primary-runtime]
+last_updated = "2026-08-12T20:17:02Z"
+source_type = "local"
+source = "/Users/yida/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
+
+[marketplaces.mem0-plugins]
+last_updated = "2026-08-13T10:47:44Z"
+last_revision = "ba2fb9f4c3a231ef177ea3b73ffcbdb9e2c4d95b"
+source_type = "git"
+source = "https://github.com/mem0ai/mem0.git"
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."mem0@mem0-plugins"]
+enabled = true
+
+[features]
+js_repl = false
+
+[mcp_servers.node_repl]
+args = []
+command = "/Applications/AI工具/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = "/Applications/AI工具/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+NODE_REPL_NODE_PATH = "/Applications/AI工具/ChatGPT.app/Contents/Resources/cua_node/bin/node"
+NODE_REPL_TRUSTED_CODE_PATHS = "/Users/yida/.codex:/Applications/AI工具/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+CODEX_HOME = "/Users/yida/.codex"
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "e7fc907079d6797973cb63f97d2562c965aad8d33f52fb726005bf6702f30afc"
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = "Control the in-app browser in conjunction with the Browser Plugin."
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = "Control the Chrome browser in conjunction with the Chrome Plugin. Prefer this method of controlling Chrome over alternatives (such as Computer Use) unless the user explicitly mentions an alternative."
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = "Control desktop apps on macOS through Computer Use."
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.803.81509"
+SKY_CUA_SERVICE_PATH = "/Users/yida/.codex/computer-use/Codex Computer Use.app"
+CODEX_CLI_PATH = "/Applications/AI工具/ChatGPT.app/Contents/Resources/codex"
+
+[mcp_servers.computer-use]
+command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+args = ["mcp"]
+cwd = "."
+enabled = false
+
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = true
+followUpQueueMode = "queue"
+
+[desktop.open-in-target-preferences]
+global = "terminal"
+
+[desktop.open-in-target-preferences.perPath]
+"/Users/yida/.openclaw" = "terminal"
+
+[projects."/Users/yida/Documents/Codex/2026-06-10/codex-cli-path"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/无名氏"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/GitHub"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/GitHub/ragflow"]
+trust_level = "trusted"
+
+[projects."/Users/yida/.openclaw"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Library/Mobile Documents/iCloud~md~obsidian/Documents"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/Codex/2026-08-03/codex-plugin-marketplace-add-mem0ai-mem0"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/Codex/2026-08-03/codex-plugin-marketplace-add-mem0ai-mem0-2"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/Codex/2026-08-03/new-chat"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Library/Mobile Documents/iCloud~md~obsidian/Documents/raw/望云"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/GitHub/test.flower.com"]
+trust_level = "trusted"
+
+[projects."/Users/yida/Documents/GitHub/aislav"]
+trust_level = "trusted"
+
+[shell_environment_policy.set]
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "e7fc907079d6797973cb63f97d2562c965aad8d33f52fb726005bf6702f30afc"
+NODE_REPL_TRUSTED_CODE_PATHS = "/Users/yida/.codex:/Applications/AI工具/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"

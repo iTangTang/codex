@@ -1,0 +1,54 @@
+# Codex 主目录：只跟踪配置、规则与自定义 skills。
+# 运行时状态、缓存、会话、密钥一律忽略。
+
+# —— 密钥与凭证 ——
+auth.json
+*.pem
+*.key
+
+# —— 数据库与 WAL ——
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+sqlite/
+
+# —— 会话 / 历史 / 建议 ——
+sessions/
+archived_sessions/
+session_index.jsonl
+history.jsonl
+transcription-history.jsonl
+dictation-history/
+ambient-suggestions/
+
+# —— 日志、缓存、临时文件 ——
+logs/
+.tmp/
+tmp/
+plugins/
+shell_snapshots/
+worktrees/
+thread-writer-locks/
+process_manager/
+ipc/
+node_repl/
+vendor_imports/
+visualizations/
+pets/
+
+# —— 本机应用与机器状态 ——
+computer-use/
+installation_id
+.codex-global-state.json
+.codex-global-state.json.*
+*codex-global-state.json*
+.personality_migration
+.sandbox_migration
+chrome-native-hosts-v2.json
+
+# —— 系统与编辑器杂项 ——
+.DS_Store
+*.bak
+*.tmp
+*~
