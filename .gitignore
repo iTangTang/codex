@@ -1,16 +1,23 @@
-# Codex 主目录：只跟踪配置、规则与自定义 skills。
-# 运行时状态、缓存、会话、密钥一律忽略。
+# Codex 主目录（CODEX_HOME）Git 仓库
+# 只跟踪：配置、规则、自定义 skills、AGENTS.md
+# 运行时状态、缓存、会话、密钥、系统内置 skills 一律忽略。
 
 # —— 密钥与凭证 ——
 auth.json
 *.pem
 *.key
+*.p12
+.env
+.env.*
 
 # —— 数据库与 WAL ——
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
 *.sqlite-journal
+*.db
+*.db-shm
+*.db-wal
 sqlite/
 
 # —— 会话 / 历史 / 建议 ——
@@ -24,8 +31,10 @@ ambient-suggestions/
 
 # —— 日志、缓存、临时文件 ——
 logs/
+*.log
 .tmp/
 tmp/
+cache/
 plugins/
 shell_snapshots/
 worktrees/
@@ -36,6 +45,9 @@ node_repl/
 vendor_imports/
 visualizations/
 pets/
+
+# —— Codex 系统内置 skills（由客户端维护，勿入库）——
+skills/.system/
 
 # —— 本机应用与机器状态 ——
 computer-use/
@@ -49,6 +61,9 @@ chrome-native-hosts-v2.json
 
 # —— 系统与编辑器杂项 ——
 .DS_Store
+Thumbs.db
 *.bak
 *.tmp
 *~
+*.swp
+*.swo

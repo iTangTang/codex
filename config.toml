@@ -19,13 +19,13 @@ source_type = "local"
 source = "/Users/yida/.codex/.tmp/bundled-marketplaces/openai-bundled"
 
 [marketplaces.openai-primary-runtime]
-last_updated = "2026-08-12T20:17:02Z"
+last_updated = "2026-08-14T08:29:16Z"
 source_type = "local"
 source = "/Users/yida/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
 
 [marketplaces.mem0-plugins]
-last_updated = "2026-08-13T10:47:44Z"
-last_revision = "ba2fb9f4c3a231ef177ea3b73ffcbdb9e2c4d95b"
+last_updated = "2026-08-14T00:39:49Z"
+last_revision = "96d45b78c702b742fc91a2ce9eae91805be9144b"
 source_type = "git"
 source = "https://github.com/mem0ai/mem0.git"
 
